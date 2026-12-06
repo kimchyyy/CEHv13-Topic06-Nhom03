@@ -4,7 +4,7 @@ Kho lưu trữ tài liệu, quy tắc phát hiện YARA và hướng dẫn tái 
 
 > **Cảnh báo an toàn:** Kho lưu trữ này **không** chứa mẫu mã độc thực thi. Toàn bộ quá trình kiểm thử được thực hiện trong mạng cô lập `Host-only` với mẫu an toàn chuẩn EICAR và kịch bản mô phỏng vô hại.
 
-## 1. Thành viên Nhóm 06 (Lớp 15DHBM06)
+## 1. Thành viên Nhóm 03 (Lớp 15DHBM06)
 * **Vũ Kim Chi** (`2033240042`) – Lab Lead / Hạ tầng máy ảo & Threat Model
 * **Lê Thị Minh Chiến** (`2033240043`) – Scope & RoE / Phân tích tĩnh / YARA & Video
 * **Mai Tiến Phát** (`2033240248`) – Tập mẫu / Phân tích động & Đối chứng AI
