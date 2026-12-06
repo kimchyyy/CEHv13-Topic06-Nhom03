@@ -1,4 +1,4 @@
-# Đề tài 06: Phân tích và nhận diện mã độc trong môi trường thực nghiệm (CEH v13 - Nhóm 06)
+# Đề tài 06: Phân tích và nhận diện mã độc trong môi trường thực nghiệm (CEH v13 - Nhóm 03 - Đề tài 06)
 
 Kho lưu trữ tài liệu, quy tắc phát hiện YARA và hướng dẫn tái lập môi trường thực nghiệm an toàn môn **Phân tích lỗ hổng và kiểm thử**.
 
