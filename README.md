@@ -1,13 +1,13 @@
-# Đề tài 06: Phân tích và nhận diện mã độc trong môi trường thực nghiệm (CEH v13 - Nhóm 03 - Đề tài 06)
+# Đề tài 06: Phân tích và nhận diện mã độc trong môi trường thực nghiệm (CEH v13 - Nhóm 03)
 
 Kho lưu trữ tài liệu, quy tắc phát hiện YARA và hướng dẫn tái lập môi trường thực nghiệm an toàn môn **Phân tích lỗ hổng và kiểm thử**.
 
 > **Cảnh báo an toàn:** Kho lưu trữ này **không** chứa mẫu mã độc thực thi. Toàn bộ quá trình kiểm thử được thực hiện trong mạng cô lập `Host-only` với mẫu an toàn chuẩn EICAR và kịch bản mô phỏng vô hại.
 
 ## 1. Thành viên Nhóm 03 (Lớp 15DHBM06)
-* **Vũ Kim Chi** (`2033240042`) – Lab Lead / Hạ tầng máy ảo & Threat Model
-* **Lê Thị Minh Chiến** (`2033240043`) – Scope & RoE / Phân tích tĩnh / YARA & Video
-* **Mai Tiến Phát** (`2033240248`) – Tập mẫu / Phân tích động & Đối chứng AI
+* **Vũ Kim Chi** – Lab Lead / Hạ tầng máy ảo & Threat Model
+* **Lê Thị Minh Chiến** – Scope & RoE / Phân tích tĩnh / YARA & Video
+* **Mai Tiến Phát** – Tập mẫu / Phân tích động & Đối chứng AI
 
 ## 2. Cấu trúc thư mục bằng chứng
 * `E1_BienBan_AnToan_Sandbox.docx` – Biên bản phạm vi, RoE, sơ đồ lab, bảng IP & Lab Threat Model
