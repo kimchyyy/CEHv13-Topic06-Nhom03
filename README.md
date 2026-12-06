@@ -10,12 +10,18 @@ Kho lưu trữ tài liệu, quy tắc phát hiện YARA và hướng dẫn tái 
 * **Mai Tiến Phát** (`2033240248`) – Tập mẫu / Phân tích động & Đối chứng AI
 
 ## 2. Cấu trúc thư mục bằng chứng
-* `E1_BienBan_AnToan_Sandbox.pdf` – Biên bản phạm vi, RoE & Lab Threat Model
+* `E1_BienBan_AnToan_Sandbox.docx` – Biên bản phạm vi, RoE, sơ đồ lab, bảng IP & Lab Threat Model
 * `E2_IOC_Table_Metadata.xlsx` – Bảng chỉ báo tĩnh (MD5, SHA-256, Entropy, Imports, Digital Signature)
 * `E3_Behavioral_Timeline.xlsx` – Trục thời gian hành vi động (Procmon, Regshot, Wireshark)
 * `E4_YARA_Rules_ConfusionMatrix.pdf` – Đánh giá Ma trận nhầm lẫn 2×2 & Đối chứng AI
 * `malware_rules.yar` – Bộ 3 quy tắc phát hiện YARA
-* **Video Demo hoàn chỉnh (5–8 phút):** `[Chèn link Google Drive / YouTube tại đây ở Tuần 14]`
+* `Procmon_Logfile.CSV` – Nhật ký giám sát tiến trình và thao tác hệ thống (Process Monitor)
+* `Regshot_Compare.txt` – Nhật ký đối chiếu thay đổi Registry trước và sau khi chạy mẫu
+* `Network_Traffic.pcapng` – Tệp bắt gói tin lưu lượng mạng giả lập (DNS & HTTP /beacon)
+* `setup_tuan11.ps1` – Script PowerShell thiết lập tập kiểm thử và trích xuất mã băm SHA-256
+* `sim_malware.bat.txt` – Kịch bản mô phỏng hành vi an toàn (đổi sang `.txt` để lưu trữ an toàn)
+* `README.md` – Tài liệu tổng quan và hướng dẫn tái lập thực nghiệm
+* **Video Demo hoàn chỉnh (5–8 phút):** `PTLH&KT_Detai06_Nhom03.mp4`
 
 ## 3. Hướng dẫn tái lập môi trường & Kiểm thử (Reproducibility)
 
